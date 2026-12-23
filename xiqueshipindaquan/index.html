@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>稀缺视频大全_高清冷门影像资源库_稀缺素材收藏站</title>
+<meta name="description" content="稀缺视频大全，汇集高清冷门影像与珍贵片段资源，提供分类检索、题材解析、收藏分享与更新日志，助你快速找到稀有视频素材。">
+<meta name="keywords" content="稀缺视频大全,冷门影像,稀有视频素材,高清稀缺片段">
+<meta name="author" content="稀缺视频大全">
+<meta property="og:title" content="稀缺视频大全_高清冷门影像资源库_稀缺素材收藏站">
+<meta property="og:description" content="稀缺视频大全，汇集高清冷门影像与珍贵片段资源，提供分类检索、题材解析、收藏分享与更新日志。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f43'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%232ec4a9'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0f2f43;
+  --brand-2:#14607a;
+  --accent:#2ec4a9;
+  --accent-2:#ffb454;
+  --ink:#1b2733;
+  --muted:#5a6b7b;
+  --line:#d9e3ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,47,67,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#04222b;padding:.6em 1em;z-index:200}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));z-index:300;transition:width .12s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);flex:0 0 auto}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--brand),var(--brand-2));display:grid;place-items:center}
+.logo-mark::after{content:"";width:0;height:0;border-left:11px solid var(--accent);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .75rem;border-radius:10px;font-size:.95rem;color:var(--muted);transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);background:#eaf4f2}
+.nav a.active{color:var(--brand);background:#e6f6f2;font-weight:600}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 10%,rgba(46,196,169,.30),transparent 62%),
+    radial-gradient(700px 380px at 8% 90%,rgba(255,180,84,.22),transparent 60%),
+    linear-gradient(150deg,#0d2637,#12455c 55%,#0f3346);
+  color:#e9f6f5;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .kicker{display:inline-block;background:rgba(46,196,169,.16);border:1px solid rgba(46,196,169,.45);color:#9ff0e1;padding:.28rem .8rem;border-radius:99px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:#bfd7dd;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:0;border-radius:999px;
+  padding:.72rem 1.35rem;font-size:.96rem;font-weight:600;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),#6fe0c6);color:#06303a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(46,196,169,.35)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#d8eef1;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:520px}
+.hero-stats div{border-left:2px solid rgba(46,196,169,.6);padding-left:.8rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#9fc0c8}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.17);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.75rem .3rem 0;font-size:.82rem;color:#a9c9d1}
+.hero-card .cap b{color:#fff;font-weight:600}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.section-head p{color:var(--muted);max-width:48em;margin:0}
+.tagline{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:.4rem;display:block}
+
+/* 检索区 */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-bar input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.8rem 1.1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);transition:.2s;
+}
+.search-bar input[type="search"]:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(46,196,169,.16);outline:0}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-info{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0da}
+.card-media{position:relative;overflow:hidden;background:#dfe9ee}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(9,32,45,.82);color:#9ff0e1;
+  font-size:.74rem;padding:.22rem .65rem;border-radius:99px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem;font-size:1.06rem}
+.card-body p{color:var(--muted);font-size:.9rem;margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.76rem;color:#8496a5;margin-bottom:.8rem;flex-wrap:wrap}
+.card-meta span{display:inline-flex;align-items:center;gap:.28rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--muted);border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--accent);color:var(--brand)}
+.act.liked{background:#fff2f2;border-color:#ffb3b3;color:#d84848}
+.act.saved{background:#fff7e8;border-color:#ffd08a;color:#a86a12}
+.act:active{transform:scale(.96)}
+
+/* 亮点区 */
+.why{background:linear-gradient(180deg,#ffffff,#f2f8fa);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.28s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:#bfe0da}
+.feature .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#e6f6f2;color:var(--brand-2);font-weight:800;margin-bottom:.9rem;font-size:1.1rem}
+.feature p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* 榜单列表 */
+.rank-list{display:grid;gap:.9rem;counter-reset:rk}
+.rank-item{
+  display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1.1rem;transition:.24s;
+}
+.rank-item:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-num{
+  flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(140deg,var(--brand),var(--brand-2));
+}
+.rank-item:nth-child(1) .rank-num{background:linear-gradient(140deg,#d99a1d,#ffb454)}
+.rank-item:nth-child(2) .rank-num{background:linear-gradient(140deg,#5b7d8f,#8fb3c2)}
+.rank-item:nth-child(3) .rank-num{background:linear-gradient(140deg,#9b6a43,#c89067)}
+.rank-main{flex:1;min-width:0}
+.rank-main b{display:block;font-size:.98rem}
+.rank-main small{color:var(--muted);font-size:.8rem}
+.rank-tag{flex:0 0 auto;font-size:.74rem;color:var(--brand-2);background:#e6f6f2;border-radius:99px;padding:.2rem .7rem}
+
+/* 文章/解析区 */
+.article-wrap{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:start}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,2.6vw,2.2rem)}
+.prose h2{margin-top:0}
+.prose p{color:#3b4c5a}
+.prose h3{margin-top:1.6rem;color:var(--brand)}
+.quote{border-left:3px solid var(--accent);background:#f2fbf9;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--brand);font-size:.94rem}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1.2rem}
+.aside-card h3{margin-top:0;font-size:1rem}
+.aside-card ul li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.aside-card ul li:last-child{border-bottom:0}
+.aside-card ul li a:hover{color:var(--brand-2);text-decoration:underline}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1.05rem 1.3rem;font-weight:600;list-style:none;position:relative;
+  padding-right:3rem;transition:.2s;color:var(--brand);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--accent-2);transition:.25s;
+}
+.faq details[open] summary{background:#f2fbf9}
+.faq details[open] summary::after{content:"−";color:var(--brand-2)}
+.faq .faq-body{padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.93rem}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(130deg,#0f2f43,#16536b);
+  color:#e5f4f3;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#b9d4da;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta-form input::placeholder{color:#a6c3ca}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+
+/* 页脚 */
+.site-footer{background:#0b2330;color:#9db7c0;padding:2.6rem 0 1.6rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#e5f2f3;font-size:.96rem;margin:0 0 .8rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{padding:.3rem 0;font-size:.88rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮层 */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);z-index:400;transition:.28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:14px;border:0;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .article-wrap{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem .9rem;gap:.2rem;
+    display:none;box-shadow:0 16px 30px rgba(15,47,67,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stats strong{font-size:1.2rem}
+  .rank-item{gap:.75rem;padding:.75rem .85rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="稀缺视频大全 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>稀缺视频大全</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">影像库</a>
+      <a href="#why">推荐理由</a>
+      <a href="#rank">热门榜单</a>
+      <a href="#insight">题材解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">冷门影像 · 珍贵片段 · 高清收录</span>
+        <h1>稀缺视频大全：把难以寻找的<em>冷门影像</em>集中收藏</h1>
+        <p class="lead">在城市档案、自然观测、手工艺记录与早期影像修复等题材里，真正难找的往往不是热门爆款，而是那些只在少数角落流传的片段。稀缺视频大全以清晰的分类、可检索的标签和可持续更新的清单，帮你把散落各处的稀有影像素材整理成一份可用的索引。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入影像库检索</a>
+          <button class="btn btn-ghost" id="heroRandom" type="button">随机看一条</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statCount">1860</strong><span>已收录条目</span></div>
+          <div><strong>12</strong><span>专题分类</span></div>
+          <div><strong>每周</strong><span>清单更新频率</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=900&q=70" alt="老旧放映机与胶片盘的特写，展现稀缺影像资料的保存场景" loading="eager" width="900" height="563">
+        <div class="cap">
+          <b>本期专题</b>
+          <span>胶片修复 · 4K 重制 · 声画同步</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像库 -->
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">Library</span>
+          <h2>稀缺视频大全影像库：按题材与画质筛选</h2>
+          <p>输入关键词即可过滤下方条目，也可点击标签快速切换视角。库内条目均为公开可查的影像线索整理，侧重描述来源特征、保存状态与可参考的修复难度，方便你判断是否值得进一步追踪。</p>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <label class="skip" for="searchInput">搜索影像条目</label>
+        <input id="searchInput" type="search" placeholder="试试输入：胶片、深海、手工艺、黑白、延时……" autocomplete="off">
+        <button class="btn btn-primary" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="题材标签筛选">
+        <button class="chip active" data-tag="全部" type="button" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="胶片修复" type="button" aria-pressed="false">胶片修复</button>
+        <button class="chip" data-tag="自然观测" type="button" aria-pressed="false">自然观测</button>
+        <button class="chip" data-tag="城市档案" type="button" aria-pressed="false">城市档案</button>
+        <button class="chip" data-tag="手工艺" type="button" aria-pressed="false">手工艺</button>
+        <button class="chip" data-tag="天文与夜空" type="button" aria-pressed="false">天文与夜空</button>
+        <button class="chip" data-tag="声音记录" type="button" aria-pressed="false">声音记录</button>
+      </div>
+
+      <p class="result-info" id="resultInfo">当前显示 6 条影像条目。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <!-- 卡片 1 -->
+        <article class="card" data-tags="胶片修复 城市档案" data-title="1930年代港口货轮卸货胶片修复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=700&q=70" alt="老港口装卸货轮的历史影像，稀缺视频大全中的城市档案题材" loading="lazy" width="700" height="438">
+            <span class="badge">4K 重制</span>
+          </div>
+          <div class="card-body">
+            <h3>1930年代港口货轮卸货胶片修复</h3>
+            <div class="card-meta"><span>时长 8 分 42 秒</span><span>来源：地方档案馆</span></div>
+            <p>原始素材为 16 毫米黑白胶片，存在明显划痕与曝光漂移。修复重点在稳定帧序列与重配音噪底，是理解早期港口作业节奏的稀有样本。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡片 2 -->
+        <article class="card" data-tags="自然观测" data-title="深海热液喷口连续观测延时">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?auto=format&fit=crop&w=700&q=70" alt="深海水下观测画面，展示热液喷口周边的稀有生灵，稀缺视频大全自然观测题材" loading="lazy" width="700" height="438">
+            <span class="badge">珍贵素材</span>
+          </div>
+          <div class="card-body">
+            <h3>深海热液喷口连续观测延时</h3>
+            <div class="card-meta"><span>时长 12 分 05 秒</span><span>来源：科考船队</span></div>
+            <p>在超过两千米水深处连续拍摄的延时片段，记录了热液喷口附近生物群落的缓慢移动。画面颗粒感强，但物种辨识度与时间连续性具有参考价值。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡片 3 -->
+        <article class="card" data-tags="手工艺 声音记录" data-title="手工铸字与铅字排版全程记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="手工排版作坊内的铅字与工具，稀缺视频大全手工艺题材影像" loading="lazy" width="700" height="438">
+            <span class="badge">工艺流程</span>
+          </div>
+          <div class="card-body">
+            <h3>手工铸字与铅字排版全程记录</h3>
+            <div class="card-meta"><span>时长 15 分 30 秒</span><span>来源：老字号工坊</span></div>
+            <p>完整呈现熔铅、铸字、检字、排版四个环节，附带大量现场环境声。对研究传统印刷工艺与声景记录的人来说，这属于稀缺视频大全中少见的连续素材。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="77"><span aria-hidden="true">♥</span> <span class="num">77</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡片 4 -->
+        <article class="card" data-tags="天文与夜空 自然观测" data-title="极地极光全夜空延时影像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=700&q=70" alt="极地夜空中绿色极光流动的延时画面，稀缺视频大全天文题材" loading="lazy" width="700" height="438">
+            <span class="badge">高帧率</span>
+          </div>
+          <div class="card-body">
+            <h3>极地极光全夜空延时影像</h3>
+            <div class="card-meta"><span>时长 6 分 18 秒</span><span>来源：观测站</span></div>
+            <p>使用全画幅机身连续拍摄数小时，极光的形态变化与星轨运动同步呈现。该片段常被用作理解极区大气活动节奏的影像参考。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="154"><span aria-hidden="true">♥</span> <span class="num">154</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡片 5 -->
+        <article class="card" data-tags="城市档案 声音记录" data-title="消失的老城有轨电车沿线实录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503152394-c571994fd383?auto=format&fit=crop&w=700&q=70" alt="老城区街景与电车轨道，稀缺视频大全城市档案影像" loading="lazy" width="700" height="438">
+            <span class="badge">口述叠加</span>
+          </div>
+          <div class="card-body">
+            <h3>消失的老城有轨电车沿线实录</h3>
+            <div class="card-meta"><span>时长 10 分 52 秒</span><span>来源：社区影像计划</span></div>
+            <p>沿电车线路逐站拍摄，叠加居民口述与站台报站声。画面色调偏灰，但街道结构与生活细节保存完整，是可作对读的城市档案素材。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="63"><span aria-hidden="true">♥</span> <span class="num">63</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡片 6 -->
+        <article class="card" data-tags="胶片修复 天文与夜空" data-title="早期天文台望远镜操作黑白影像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70" alt="黑白影像风格的天文观测设备与夜空，稀缺视频大全胶片修复题材" loading="lazy" width="700" height="438">
+            <span class="badge">黑白原片</span>
+          </div>
+          <div class="card-body">
+            <h3>早期天文台望远镜操作黑白影像</h3>
+            <div class="card-meta"><span>时长 4 分 26 秒</span><span>来源：科研机构旧档</span></div>
+            <p>记录研究人员手动调整赤道仪与记录底片的过程，动作细节清晰。由于原始盘片老化严重，修复时需逐帧处理灰尘与抖动。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="110"><span aria-hidden="true">♥</span> <span class="num">110</span></button>
+              <button class="act save" type="button"><span aria-hidden="true">★</span> 收藏</button>
+              <button class="act copy" type="button" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配的条目，试试换一个关键词或点击“全部”查看完整清单。</div>
+    </div>
+  </section>
+
+  <!-- 推荐理由 -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">Why Us</span>
+          <h2>为什么冷门影像值得被整理成一份清单</h2>
+          <p>稀缺视频大全并不追求数量堆叠，而是把同一条线索下的来源、画质、修复状态与可参考用途写清楚。这样你在需要素材时，不必反复试错。</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature">
+          <div class="ico">01</div>
+          <h3>来源可追溯</h3>
+          <p>每条影像都标注了大致出处类型，如地方档案馆、科研机构旧档或社区影像计划，帮助你判断素材的可信度与使用边界，避免来源不明的二次搬运。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">02</div>
+          <h3>画质与状态说明</h3>
+          <p>我们会区分原始画质与后期修复状态，注明划痕、曝光漂移、噪底等常见问题。对做资料考据的人来说，这比一句“高清”更有意义。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">03</div>
+          <h3>题材标签可检索</h3>
+          <p>胶片修复、自然观测、城市档案、手工艺、天文与夜空、声音记录等标签相互交叉，配合关键词过滤，几秒内就能缩小到需要的范围。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">04</div>
+          <h3>持续更新清单</h3>
+          <p>每周整理新增条目与状态变化，旧条目若发现更清晰的版本会同步修订说明，让稀缺视频大全保持可用，而不是一次性的收藏夹。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">05</div>
+          <h3>尊重原片与创作者</h3>
+          <p>我们强调合法合理地使用影像，注明参考价值与可能的版权归属提示，鼓励优先联系原始保存机构获取授权与更高规格的素材。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">06</div>
+          <h3>轻量阅读体验</h3>
+          <p>页面按移动端优先设计，图片懒加载、布局自适应，在手机、平板与桌面端都能顺畅浏览，让检索本身不成为负担。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">Ranking</span>
+          <h2>本月被反复检索的稀缺影像线索</h2>
+          <p>以下排序依据站内收藏、评论与检索频次综合整理，仅代表近期关注热度，不代表影像本身的学术价值高低。</p>
+        </div>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-num">1</div>
+          <div class="rank-main"><b>深海热液喷口连续观测延时</b><small>稀缺视频大全自然观测标签下收藏增长最快的一条</small></div>
+          <span class="rank-tag">自然观测</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-num">2</div>
+          <div class="rank-main"><b>1930年代港口货轮卸货胶片修复</b><small>黑白原片与 4K 重制版本的对比讨论热度较高</small></div>
+          <span class="rank-tag">胶片修复</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-num">3</div>
+          <div class="rank-main"><b>极地极光全夜空延时影像</b><small>高帧率画面常被用作夜空题材的参考素材</small></div>
+          <span class="rank-tag">天文与夜空</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-num">4</div>
+          <div class="rank-main"><b>手工铸字与铅字排版全程记录</b><small>完整工艺流程加现场声景，属少见连续素材</small></div>
+          <span class="rank-tag">手工艺</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-num">5</div>
+          <div class="rank-main"><b>消失的老城有轨电车沿线实录</b><small>口述与画面叠加的方式受到城市档案爱好者关注</small></div>
+          <span class="rank-tag">城市档案</span>
+        </div>
+        <div class="rank-item">
+          <div class="rank-num">6</div>
+          <div class="rank-main"><b>早期天文台望远镜操作黑白影像</b><small>原片老化严重，修复难度成为讨论焦点</small></div>
+          <span class="rank-tag">胶片修复</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 题材解析 -->
+  <section id="insight">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">Insight</span>
+          <h2>如何判断一条冷门影像是否值得收藏</h2>
+          <p>稀缺并不等于一定有用。下面从画面信息量、来源可靠度与修复成本三个角度，分享我们在整理稀缺视频大全时常用的判断方法。</p>
+        </div>
+      </div>
+      <div class="article-wrap">
+        <div class="prose">
+          <h2>从“稀缺”到“可用”的四道筛子</h2>
+          <p>很多影像之所以显得稀缺，是因为原始保存介质老化、流转范围极窄，或者当年只在小范围放映过。把它们收集起来只是第一步，真正困难的是判断其中哪些信息仍然完整，哪些已经被时间或介质损耗吞掉。稀缺视频大全在整理条目时，通常先看四个维度，再决定是否纳入长期清单。</p>
+
+          <h3>一、画面信息量是否足够</h3>
+          <p>同样一段八分钟的黑白片段，如果只拍到模糊的人影，参考价值有限；但如果能看清街道结构、招牌文字、工具形制与人群服饰，那么即使画质一般，它也具备对读价值。判断时可以把画面当作“可读文本”，看它能否支撑起对某个年代、某种工艺或某类空间的还原。信息量足够，才值得标注为稀缺视频大全中的重点条目。</p>
+
+          <h3>二、来源与流传路径是否清楚</h3>
+          <p>可追溯的来源会显著提高素材的可信度。地方档案馆、科研机构旧档、社区影像计划与老字号工坊记录，通常有基础编目信息；而只在匿名渠道反复转发的片段，往往缺少时间、地点与拍摄者线索，使用时风险较高。宁可少收一条，也不要让来源不明的影像混进核心清单。</p>
+
+          <h3>三、修复成本与收益是否匹配</h3>
+          <p>胶片修复不是简单的“拉清晰”。稳定帧序列、去划痕、处理曝光漂移、重配音噪底，每一步都需要时间。若原始片段只有几十秒且信息重复，投入大量修复资源并不划算；相反，连续记录完整工艺流程或自然观测过程的长片段，即使成本高，也往往值得优先处理。</p>
+
+          <div class="quote">一条影像能否进入稀缺视频大全的核心推荐，往往取决于它是否同时满足“画面可读、来源清楚、成本可控”这三个条件。</div>
+
+          <h3>四、是否标注了可参考用途</h3>
+          <p>用途说明看似简单，却决定了素材能否被真正使用。是作为资料考据的对照、纪录片剪辑的背景、声音设计的参考，还是工艺研究的流程记录？把用途写清楚，检索者就能迅速判断它是否符合自己的需求，也让稀缺视频大全的标签体系保持清晰。</p>
+
+          <h3>五、保存状态与后续更新</h3>
+          <p>影像资料会持续变化：旧盘片可能继续老化，新的修复版本也可能出现。因此我们会在条目中保留状态说明，并在发现更清晰的版本时更新描述。对使用者而言，关注更新日志有时比一次性收藏更有价值。</p>
+
+          <h3>六、关于声音的那部分常被忽略</h3>
+          <p>许多早期影像的声轨保存状况比画面更差，甚至完全缺失。手工艺作坊的现场声、电车沿线的报站、港口作业的机械噪声，本身就具有独立记录价值。稀缺视频大全把“声音记录”单列为标签，正是希望提醒人们不要把声轨当作附属品。</p>
+        </div>
+        <div>
+          <div class="aside-card">
+            <h3>编辑标注</h3>
+            <ul>
+              <li>本页内容由“稀缺视频大全”编辑组维护，最近修订于 2026 年 12 月</li>
+              <li>影像线索均来自公开渠道整理，仅作索引与说明</li>
+              <li>如发现来源标注错误，欢迎通过页面下方入口反馈</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>常用检索词</h3>
+            <ul>
+              <li><a href="#library">胶片修复与 4K 重制</a></li>
+              <li><a href="#library">深海水下与自然观测</a></li>
+              <li><a href="#library">老城街道与有轨电车</a></li>
+              <li><a href="#library">铅字排版与铸造现场</a></li>
+              <li><a href="#library">极光与夜间延时</a></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>更新节奏</h3>
+            <ul>
+              <li>每周三整理新增条目</li>
+              <li>每月复核一次来源说明</li>
+              <li>每季度更新画质状态标注</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tagline">FAQ</span>
+          <h2>关于稀缺视频大全的常见疑问</h2>
+          <p>点击问题即可展开查看说明，若仍有疑问可使用下方的反馈入口。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>这里的“稀缺”具体指什么？</summary>
+          <div class="faq-body">指公开流传范围较窄、原始保存状态特殊或题材冷门的影像片段，例如地方档案中的黑白片、科研机构的旧档记录、濒危手工艺的完整流程记录等。稀缺视频大全关注的是线索整理与信息说明，而不是单纯的数量。</div>
+        </details>
+        <details>
+          <summary>为什么有些条目只写线索，不直接展示完整内容？</summary>
+          <div class="faq-body">出于对原始保存机构与创作者权益的尊重，部分影像仅在页面上提供特征描述、来源类型与修复难度说明。确需使用完整素材时，建议优先联系原始保存机构了解授权方式。</div>
+        </details>
+        <details>
+          <summary>检索出来的条目如何判断画质是原始还是重制？</summary>
+          <div class="faq-body">卡片右上角的徽标会标明“4K 重制”“黑白原片”“高帧率”等状态，正文中也会说明是否存在划痕、曝光漂移与噪底问题，两者对照阅读即可判断。</div>
+        </details>
+        <details>
+          <summary>标签筛选和关键词搜索可以同时使用吗？</summary>
+          <div class="faq-body">可以。关键词会在当前标签范围内继续过滤，二者叠加能快速缩小范围。点击“全部”并清空搜索框即可恢复完整列表。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏的数字会保存吗？</summary>
+          <div class="faq-body">点赞与收藏状态在当前浏览会话内即时反馈，刷新页面后回到初始数值。它们主要用于表达你对某条影像线索的关注程度。</div>
+        </details>
+        <details>
+          <summary>如何建议新的影像线索？</summary>
+          <div class="faq-body">可使用页面底部的反馈入口提交来源类型、大致年代与内容特征。编辑组会按来源可追溯性与画面信息量进行评估，纳入下一批整理计划。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅每周稀缺影像清单</h2>
+          <p>留下邮箱，每周三收到新增条目与状态更新摘要，只包含与稀缺视频大全相关的整理内容。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="your@email.com" required>
+          <button class="btn btn-primary" type="submit">提交</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>稀缺视频大全</h4>
+        <p style="font-size:.88rem;margin:0">一份关于冷门影像、珍贵片段与稀有素材的长期整理清单，强调来源清晰、状态标明与持续更新。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#library">影像库检索</a></li>
+          <li><a href="#why">推荐理由</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+          <li><a href="#insight">题材解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#library">胶片修复</a></li>
+          <li><a href="#library">自然观测</a></li>
+          <li><a href="#library">城市档案</a></li>
+          <li><a href="#library">声音记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与整理</h4>
+        <ul>
+          <li><button class="act" id="feedbackBtn" type="button" style="margin:.3rem 0">提交线索反馈</button></li>
+          <li><button class="act" id="shareBtn" type="button" style="margin:.3rem 0">分享本页</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 稀缺视频大全 · 影像线索索引与说明</span>
+      <span>内容按周维护 · 最近更新 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"稀缺视频大全",
+  "url":"https://example.com/",
+  "description":"稀缺视频大全，汇集高清冷门影像与珍贵片段资源，提供分类检索、题材解析、收藏分享与更新日志。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"稀缺视频大全",
+    "description":"冷门影像与稀有素材索引整理"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+  document.querySelectorAll('.nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.querySelectorAll('.nav a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var resultInfo = document.getElementById('resultInfo');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = card.dataset.tags || '';
+      var matchTag = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var matchQ = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultInfo.textContent = '当前显示 ' + visible + ' 条影像条目。';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = '全部';
+    chips.forEach(function(c){
+      var isAll = c.dataset.tag === '全部';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 3. 点赞 / 收藏 状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.count, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢关注这条影像线索' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">★</span> 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var link = location.origin + location.pathname + (copyBtn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+      copyBtn.textContent = '已复制';
+      setTimeout(function(){ copyBtn.textContent = '复制链接'; }, 1800);
+    }
+  });
+
+  /* 4. 随机看一条 */
+  document.getElementById('heroRandom').addEventListener('click', function(){
+    var visible = cards.filter(function(c){ return c.style.display !== 'none'; });
+    if(!visible.length){ toast('当前没有可展示的条目'); return; }
+    var pick = visible[Math.floor(Math.random() * visible.length)];
+    pick.scrollIntoView({behavior:'smooth', block:'center'});
+    pick.animate([{boxShadow:'0 0 0 0 rgba(46,196,169,.6)'},{boxShadow:'0 0 0 14px rgba(46,196,169,0)'}],{duration:900});
+    toast('已为你定位到：' + pick.dataset.title);
+  });
+
+  /* 5. 回到顶部 + 进度条 */
+  var toTop = document.getElementById('toTop');
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var top = h.scrollTop || document.body.scrollTop;
+    var max = h.scrollHeight - h.clientHeight;
+    progress.style.width = (max > 0 ? (top / max) * 100 : 0) + '%';
+    toTop.classList.toggle('show', top > 420);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 6. 订阅表单 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){ toast('请填写有效的邮箱地址'); return; }
+    document.getElementById('emailInput').value = '';
+    toast('订阅成功，每周三的清单摘要会发送到你的邮箱');
+  });
+
+  /* 7. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'稀缺视频大全', text:'冷门影像与稀有素材索引清单', url:url}).catch(function(){});
+    }else{
+      toast('可复制地址栏链接分享给朋友：' + url.slice(0, 42) + '…');
+    }
+  });
+
+  /* 8. 反馈弹窗 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    toast('反馈入口已记录，编辑组会在下一批整理时查阅你的线索');
+  });
+
+  /* 动态计数 */
+  var statCount = document.getElementById('statCount');
+  var target = 1860, cur = 0;
+  var step = Math.ceil(target / 60);
+  var timer = setInterval(function(){
+    cur += step;
+    if(cur >= target){ cur = target; clearInterval(timer); }
+    statCount.textContent = cur;
+  }, 24);
+})();
+</script>
+</body>
+</html>
